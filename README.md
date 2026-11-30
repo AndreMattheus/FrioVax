@@ -557,7 +557,10 @@ com **Authorize** usando o access token. O Postman também importa `/q/openapi`.
   [proteção de main](docs/evidencias/sprint-2/protecao-main.md).
 - Processo: [acordo](docs/processo.md), [medição](docs/medicao-sprint-2.md),
   [DORA](docs/metricas-02.md), [fluxo de valor e experimento](docs/fluxo-de-valor.md),
-  [uso de IA](docs/uso-de-ia.md), [Project](https://github.com/users/AndreMattheus/projects/1).
+  [retrospectiva final](docs/retrospectiva-02.md), [uso de IA](docs/uso-de-ia.md),
+  [Project](https://github.com/users/AndreMattheus/projects/1).
+- Entrega final: [checklist da Sprint 2](docs/checklist-sprint-2.md), com hash, CI, URLs
+  e conferência do Fator de Participação.
 - Histórico da Sprint 1: [checklist](docs/checklist-sprint-1.md),
   [validação](docs/validacao-sprint-1.md), [métricas](docs/metricas-sprint-1.md),
   [retrospectiva](docs/retrospectiva-01.md).
