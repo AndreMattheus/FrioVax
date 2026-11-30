@@ -81,9 +81,11 @@ python -m unittest discover -s docs/scripts -p test_participacao.py -v
 
 `apurar` não acessa a rede e falha se algum arquivo do snapshot divergir do manifesto.
 
-## Pendências até 30/11, 23:59
+## Submissões e encerramento
 
-- [ ] **Submissão no SIGAA de Web II:** registrar aqui o horário e o responsável quando o comprovante existir.
-- [ ] **Submissão no SIGAA de Processos:** registrar aqui o horário e o responsável quando o comprovante existir.
+O número de submissão do SIGAA é o comprovante de cada entrega. Os dois comprovantes foram apresentados por Leonardo na auditoria.
+
+- [x] **Submissão no SIGAA de Web II** (DIM0547 — T01, 2026.2): comprovante de submissão **nº 4153703**, emitido em 30/11/2026 com "Submissão da tarefa realizada com sucesso".
+- [x] **Submissão no SIGAA de Processos** (DIM0510 — T01, 2026.2): comprovante de submissão **nº 4153707**, emitido em 30/11/2026 com "Submissão da tarefa realizada com sucesso".
 - [ ] **Hash final:** após o merge do PR desta auditoria, comentar na [#97](https://github.com/AndreMattheus/FrioVax/issues/97) o hash de integração, o horário e o link do CI verde.
 - [ ] **Encerramento:** fechar a #97 com `Finished date` no Project e só então fechar a [milestone Sprint 2](https://github.com/AndreMattheus/FrioVax/milestone/3).
