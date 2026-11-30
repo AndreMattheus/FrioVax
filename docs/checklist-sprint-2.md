@@ -40,6 +40,7 @@ Não há GitHub Release. A "release pública" deste projeto é a publicação no
 - [x] **Fluxo de valor com tempos, gargalo e melhoria com métrica-alvo:** [fluxo-de-valor.md](fluxo-de-valor.md) e [plano de medição](medicao-sprint-2.md).
 - [x] **Retrospectiva final:** [retrospectiva-02.md](retrospectiva-02.md), com as ações da retrospectiva 01 conferidas e a evolução com dados.
 - [x] **Quadro representa o trabalho real:** na [milestone Sprint 2](https://github.com/AndreMattheus/FrioVax/milestone/3), 42 issues fechadas e apenas a #97 aberta durante a auditoria; [Project](https://github.com/users/AndreMattheus/projects/1).
+- [x] **Start date e Finished date em todos os cartões concluídos:** na auditoria, 22 Start date e 28 Finished date estavam vazios e foram preenchidos por [`preencher-datas-project.py`](scripts/preencher-datas-project.py) a partir de fontes do GitHub: primeira entrada em `Em Progresso` (ou abertura do PR, como aproximação), merge do PR que fecha a issue e, nas histórias, menor início das subtarefas e fechamento. A fonte de cada data está em [datas-project.csv](evidencias/sprint-2/datas-project.csv). Datas já registradas pela equipe foram mantidas; os seis campos que diferem do cálculo, em #72, #77, #79, #86 e #95, aparecem no CSV. A [#98](https://github.com/AndreMattheus/FrioVax/issues/98), não planejada, ficou sem datas.
 
 ## Comunicação
 
