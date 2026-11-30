@@ -74,6 +74,14 @@ reais no Project permanecem sob responsabilidade da equipe.
 
 ## Política da equipe
 
+Registro de 30/11/2026 — OpenAI Codex: apoio à elaboração e revisão do roteiro
+da #96 com base nos guias e rubricas fornecidos, divisão de falas, preparação
+dos comandos de demonstração e atualização do link do vídeo no README.
+Arthur definiu a entrega em vídeo único, realizou a gravação e informou sua
+publicação. Arthur deve conferir a cobertura do roteiro, duração e acesso sem
+login; Leonardo deve revisar o PR. A inclusão do link não comprova a validação
+da reprodução externa nem a aprovação do novo formato pelo professor.
+
 Registro de 14/11/2026 — OpenAI Codex: consolidacao no PR #111 das evidencias
 da #88 e da dispensa de backup por publicacao no ambiente academico; ajuste do
 workflow, preflight, testes e ADR. Scripts e evidencias de recuperacao preservados.

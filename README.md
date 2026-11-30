@@ -565,8 +565,9 @@ com **Authorize** usando o access token. O Postman também importa `/q/openapi`.
 ## Vídeos e próximas conferências
 
 [Vídeo da Sprint 1](https://www.youtube.com/watch?v=Jerz6RtwuYE).
-Os dois vídeos da Sprint 2 serão publicados pela [#96](https://github.com/AndreMattheus/FrioVax/issues/96),
-com base nos guias das disciplinas e nos [roteiros históricos](docs/roteiro-video-sprint-1.md).
+[Vídeo único da Sprint 2 — Web II e Processos de Software](https://www.youtube.com/watch?v=FrOmfDzdjFI).
+A entrega da [#96](https://github.com/AndreMattheus/FrioVax/issues/96) reúne as duas disciplinas em um único vídeo,
+conforme definição de Arthur em 30/11/2026.
 
 ## Equipe e licença
 
