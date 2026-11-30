@@ -16,6 +16,14 @@ Este registro reúne os apoios de IA declarados pela equipe no repositório e os
 
 ## Sprint 2
 
+Registro de 30/11/2026 — Claude Code: apoio à #97 na auditoria final. Comparou
+os guias, tarefas e rubricas da Sprint 2 das duas disciplinas com o repositório,
+a milestone, o Project, o CI de `main` e as URLs públicas; escreveu o script e
+os testes da conferência do Fator de Participação, coletou o snapshot e redigiu
+o [checklist da Sprint 2](checklist-sprint-2.md). Leonardo deve conferir
+os resultados e Arthur deve revisar o PR. As submissões no SIGAA e seus comprovantes
+são feitos pela equipe, sem apoio da ferramenta.
+
 Registro de 26/11/2026 — OpenAI Codex: apoio à #89 no script, testes e evidências,
 incluindo os ajustes de capacidade persistida e URL do redeploy após revisão.
 Arthur executou o ensaio autenticado; Leonardo deve revisar código e resultados.
