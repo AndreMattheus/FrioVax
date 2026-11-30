@@ -54,7 +54,9 @@ Para executar: Docker Engine com Compose (`docker compose`) ou Docker Desktop em
 8080, 8081 e 5432 livres, internet para o primeiro build e Git para obter o repositório.
 Não é necessário instalar Java, Maven, Go, mise ou OpenSSL no host.
 As imagens usam Java 25, Go 1.27 e PostgreSQL 17; as ferramentas de desenvolvimento
-estão fixadas em [mise.toml](mise.toml). Não foi estabelecida versão mínima de Docker.
+estão fixadas em [mise.toml](mise.toml). Não foi estabelecida versão mínima de Docker;
+o Compose foi validado com Docker Engine 29.6.2 (macOS), Docker Desktop 4.94.0/Engine 29.8.2
+(Windows) e Docker 29.10.1 (Fedora, [validação externa](docs/evidencias/sprint-2/validacao/validacao-externa-94.md)).
 
 ```sh
 git clone https://github.com/AndreMattheus/FrioVax.git
@@ -557,7 +559,10 @@ com **Authorize** usando o access token. O Postman também importa `/q/openapi`.
   [proteção de main](docs/evidencias/sprint-2/protecao-main.md).
 - Processo: [acordo](docs/processo.md), [medição](docs/medicao-sprint-2.md),
   [DORA](docs/metricas-02.md), [fluxo de valor e experimento](docs/fluxo-de-valor.md),
-  [uso de IA](docs/uso-de-ia.md), [Project](https://github.com/users/AndreMattheus/projects/1).
+  [retrospectiva final](docs/retrospectiva-02.md), [uso de IA](docs/uso-de-ia.md),
+  [Project](https://github.com/users/AndreMattheus/projects/1).
+- Entrega final: [checklist da Sprint 2](docs/checklist-sprint-2.md), com hash, CI, URLs
+  e conferência do Fator de Participação.
 - Histórico da Sprint 1: [checklist](docs/checklist-sprint-1.md),
   [validação](docs/validacao-sprint-1.md), [métricas](docs/metricas-sprint-1.md),
   [retrospectiva](docs/retrospectiva-01.md).

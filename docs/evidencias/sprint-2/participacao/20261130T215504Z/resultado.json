@@ -1,0 +1,539 @@
+{
+ "snapshot": "docs/evidencias/sprint-2/participacao/20261130T215504Z",
+ "origin_main": "904bac38235881ba540c4f890f31541924b85adb",
+ "coletado": "2026-11-30T21:55:04.491764Z",
+ "periodo": {
+  "inicio": "2026-11-01T00:00:00-03:00",
+  "fim": "2026-12-01T00:00:00-03:00",
+  "intervalo": "[inicio, fim)"
+ },
+ "semanas": [
+  {
+   "inicio": "2026-10-26",
+   "fim": "2026-11-01",
+   "parcial": true
+  },
+  {
+   "inicio": "2026-11-02",
+   "fim": "2026-11-08",
+   "parcial": false
+  },
+  {
+   "inicio": "2026-11-09",
+   "fim": "2026-11-15",
+   "parcial": false
+  },
+  {
+   "inicio": "2026-11-16",
+   "fim": "2026-11-22",
+   "parcial": false
+  },
+  {
+   "inicio": "2026-11-23",
+   "fim": "2026-11-29",
+   "parcial": false
+  },
+  {
+   "inicio": "2026-11-30",
+   "fim": "2026-12-06",
+   "parcial": true
+  }
+ ],
+ "minimo_semanas": 3,
+ "totais": {
+  "commits_main": 36,
+  "commits_originais_prs": 145,
+  "linhas_alteradas_main": 426672,
+  "prs_integrados": 36
+ },
+ "desconhecidos": [],
+ "autoria_vs_integracao_divergente": [],
+ "integrantes": [
+  {
+   "integrante": "arthurFeijo",
+   "commits_main": 9,
+   "pct_commits_main": 25.0,
+   "commits_originais_prs": 23,
+   "pct_commits_originais": 15.9,
+   "linhas_alteradas_main": 346410,
+   "pct_linhas": 81.2,
+   "coautorias_recebidas": 0,
+   "semanas": [
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23",
+    "2026-11-30"
+   ],
+   "prs_integrados": [
+    104,
+    109,
+    111,
+    113,
+    118,
+    125,
+    131,
+    133,
+    137
+   ],
+   "reviews": [
+    {
+     "pr": 100,
+     "id": 5758658719,
+     "estado": "APPROVED",
+     "enviado": "2026-11-03T19:57:56Z"
+    },
+    {
+     "pr": 101,
+     "id": 5759256756,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-03T20:48:30Z"
+    },
+    {
+     "pr": 101,
+     "id": 5759613357,
+     "estado": "APPROVED",
+     "enviado": "2026-11-03T21:18:38Z"
+    },
+    {
+     "pr": 103,
+     "id": 5776740021,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-04T22:23:09Z"
+    },
+    {
+     "pr": 103,
+     "id": 5777433789,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-04T23:27:15Z"
+    },
+    {
+     "pr": 103,
+     "id": 5802707940,
+     "estado": "APPROVED",
+     "enviado": "2026-11-06T15:43:43Z"
+    },
+    {
+     "pr": 106,
+     "id": 5818781645,
+     "estado": "APPROVED",
+     "enviado": "2026-11-08T17:05:00Z"
+    },
+    {
+     "pr": 112,
+     "id": 5908580565,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-15T02:20:38Z"
+    },
+    {
+     "pr": 112,
+     "id": 5911126241,
+     "estado": "APPROVED",
+     "enviado": "2026-11-15T14:05:42Z"
+    },
+    {
+     "pr": 114,
+     "id": 5942611618,
+     "estado": "APPROVED",
+     "enviado": "2026-11-17T16:40:52Z"
+    },
+    {
+     "pr": 120,
+     "id": 6005915915,
+     "estado": "APPROVED",
+     "enviado": "2026-11-21T14:24:40Z"
+    },
+    {
+     "pr": 128,
+     "id": 6043359184,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-24T16:35:07Z"
+    },
+    {
+     "pr": 128,
+     "id": 6046268062,
+     "estado": "APPROVED",
+     "enviado": "2026-11-24T19:50:49Z"
+    },
+    {
+     "pr": 132,
+     "id": 6074390874,
+     "estado": "APPROVED",
+     "enviado": "2026-11-26T12:48:34Z"
+    },
+    {
+     "pr": 136,
+     "id": 6104413247,
+     "estado": "APPROVED",
+     "enviado": "2026-11-29T19:26:28Z"
+    }
+   ],
+   "condicoes": {
+    "commits_ou_linhas": true,
+    "metade_semanas": true,
+    "pr_integrado": true,
+    "review": true
+   },
+   "fator": 1.0
+  },
+  {
+   "integrante": "biancammedeiros",
+   "commits_main": 9,
+   "pct_commits_main": 25.0,
+   "commits_originais_prs": 31,
+   "pct_commits_originais": 21.4,
+   "linhas_alteradas_main": 9949,
+   "pct_linhas": 2.3,
+   "coautorias_recebidas": 0,
+   "semanas": [
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23"
+   ],
+   "prs_integrados": [
+    107,
+    108,
+    110,
+    116,
+    119,
+    124,
+    127,
+    130,
+    135
+   ],
+   "reviews": [
+    {
+     "pr": 102,
+     "id": 5773758217,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-04T18:39:09Z"
+    },
+    {
+     "pr": 102,
+     "id": 5778482795,
+     "estado": "APPROVED",
+     "enviado": "2026-11-05T01:25:25Z"
+    },
+    {
+     "pr": 105,
+     "id": 5818316137,
+     "estado": "APPROVED",
+     "enviado": "2026-11-08T14:46:53Z"
+    },
+    {
+     "pr": 115,
+     "id": 5942473545,
+     "estado": "APPROVED",
+     "enviado": "2026-11-17T16:33:07Z"
+    },
+    {
+     "pr": 117,
+     "id": 5958806177,
+     "estado": "COMMENTED",
+     "enviado": "2026-11-18T14:42:26Z"
+    },
+    {
+     "pr": 117,
+     "id": 5958818743,
+     "estado": "APPROVED",
+     "enviado": "2026-11-18T14:43:10Z"
+    },
+    {
+     "pr": 121,
+     "id": 6014495822,
+     "estado": "APPROVED",
+     "enviado": "2026-11-22T20:56:34Z"
+    },
+    {
+     "pr": 123,
+     "id": 6014716209,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-22T21:50:58Z"
+    },
+    {
+     "pr": 123,
+     "id": 6025453692,
+     "estado": "APPROVED",
+     "enviado": "2026-11-23T16:37:37Z"
+    },
+    {
+     "pr": 129,
+     "id": 6043708078,
+     "estado": "APPROVED",
+     "enviado": "2026-11-24T16:57:29Z"
+    },
+    {
+     "pr": 134,
+     "id": 6092333630,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-27T18:58:37Z"
+    },
+    {
+     "pr": 134,
+     "id": 6097699938,
+     "estado": "APPROVED",
+     "enviado": "2026-11-28T12:08:38Z"
+    }
+   ],
+   "condicoes": {
+    "commits_ou_linhas": true,
+    "metade_semanas": true,
+    "pr_integrado": true,
+    "review": true
+   },
+   "fator": 1.0
+  },
+  {
+   "integrante": "leonardonadson",
+   "commits_main": 10,
+   "pct_commits_main": 27.8,
+   "commits_originais_prs": 63,
+   "pct_commits_originais": 43.4,
+   "linhas_alteradas_main": 62766,
+   "pct_linhas": 14.7,
+   "coautorias_recebidas": 0,
+   "semanas": [
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23"
+   ],
+   "prs_integrados": [
+    100,
+    101,
+    103,
+    106,
+    112,
+    114,
+    120,
+    128,
+    132,
+    136
+   ],
+   "reviews": [
+    {
+     "pr": 104,
+     "id": 5804519782,
+     "estado": "APPROVED",
+     "enviado": "2026-11-06T17:47:07Z"
+    },
+    {
+     "pr": 104,
+     "id": 5804561513,
+     "estado": "APPROVED",
+     "enviado": "2026-11-06T17:50:18Z"
+    },
+    {
+     "pr": 109,
+     "id": 5859055233,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-11T12:56:37Z"
+    },
+    {
+     "pr": 109,
+     "id": 5861296640,
+     "estado": "APPROVED",
+     "enviado": "2026-11-11T15:37:41Z"
+    },
+    {
+     "pr": 111,
+     "id": 5908105160,
+     "estado": "APPROVED",
+     "enviado": "2026-11-15T00:25:20Z"
+    },
+    {
+     "pr": 113,
+     "id": 5913569828,
+     "estado": "APPROVED",
+     "enviado": "2026-11-15T23:47:51Z"
+    },
+    {
+     "pr": 116,
+     "id": 5987123179,
+     "estado": "APPROVED",
+     "enviado": "2026-11-20T03:37:17Z"
+    },
+    {
+     "pr": 118,
+     "id": 5962499395,
+     "estado": "APPROVED",
+     "enviado": "2026-11-18T18:16:23Z"
+    },
+    {
+     "pr": 125,
+     "id": 6041835379,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-24T15:08:43Z"
+    },
+    {
+     "pr": 125,
+     "id": 6043671329,
+     "estado": "APPROVED",
+     "enviado": "2026-11-24T16:55:09Z"
+    },
+    {
+     "pr": 131,
+     "id": 6067173061,
+     "estado": "APPROVED",
+     "enviado": "2026-11-26T01:05:13Z"
+    },
+    {
+     "pr": 133,
+     "id": 6076019410,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-26T14:41:00Z"
+    },
+    {
+     "pr": 133,
+     "id": 6084001430,
+     "estado": "APPROVED",
+     "enviado": "2026-11-27T05:47:49Z"
+    },
+    {
+     "pr": 137,
+     "id": 6121002747,
+     "estado": "APPROVED",
+     "enviado": "2026-11-30T21:36:42Z"
+    }
+   ],
+   "condicoes": {
+    "commits_ou_linhas": true,
+    "metade_semanas": true,
+    "pr_integrado": true,
+    "review": true
+   },
+   "fator": 1.0
+  },
+  {
+   "integrante": "AndreMattheus",
+   "commits_main": 8,
+   "pct_commits_main": 22.2,
+   "commits_originais_prs": 28,
+   "pct_commits_originais": 19.3,
+   "linhas_alteradas_main": 7547,
+   "pct_linhas": 1.8,
+   "coautorias_recebidas": 1,
+   "semanas": [
+    "2026-11-02",
+    "2026-11-16",
+    "2026-11-23"
+   ],
+   "prs_integrados": [
+    102,
+    105,
+    115,
+    117,
+    121,
+    123,
+    129,
+    134
+   ],
+   "reviews": [
+    {
+     "pr": 107,
+     "id": 5821465127,
+     "estado": "APPROVED",
+     "enviado": "2026-11-09T03:52:09Z"
+    },
+    {
+     "pr": 108,
+     "id": 5829529871,
+     "estado": "APPROVED",
+     "enviado": "2026-11-09T17:00:40Z"
+    },
+    {
+     "pr": 110,
+     "id": 5899906598,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-14T00:17:54Z"
+    },
+    {
+     "pr": 110,
+     "id": 5905431914,
+     "estado": "APPROVED",
+     "enviado": "2026-11-14T15:32:38Z"
+    },
+    {
+     "pr": 116,
+     "id": 5966288065,
+     "estado": "APPROVED",
+     "enviado": "2026-11-18T22:34:10Z"
+    },
+    {
+     "pr": 119,
+     "id": 6001571821,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-21T01:00:37Z"
+    },
+    {
+     "pr": 119,
+     "id": 6006887383,
+     "estado": "APPROVED",
+     "enviado": "2026-11-21T17:16:53Z"
+    },
+    {
+     "pr": 124,
+     "id": 6025862498,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-23T17:05:00Z"
+    },
+    {
+     "pr": 124,
+     "id": 6028024989,
+     "estado": "APPROVED",
+     "enviado": "2026-11-23T19:23:59Z"
+    },
+    {
+     "pr": 127,
+     "id": 6044820759,
+     "estado": "APPROVED",
+     "enviado": "2026-11-24T18:12:18Z"
+    },
+    {
+     "pr": 130,
+     "id": 6058091668,
+     "estado": "CHANGES_REQUESTED",
+     "enviado": "2026-11-25T13:02:10Z"
+    },
+    {
+     "pr": 130,
+     "id": 6060027657,
+     "estado": "APPROVED",
+     "enviado": "2026-11-25T14:59:31Z"
+    },
+    {
+     "pr": 135,
+     "id": 6104044221,
+     "estado": "APPROVED",
+     "enviado": "2026-11-29T17:47:05Z"
+    }
+   ],
+   "condicoes": {
+    "commits_ou_linhas": true,
+    "metade_semanas": true,
+    "pr_integrado": true,
+    "review": true
+   },
+   "fator": 1.0
+  }
+ ],
+ "preparo_21_31_10": {
+  "arthurFeijo": {
+   "commits_main": 0,
+   "prs_integrados": []
+  },
+  "biancammedeiros": {
+   "commits_main": 0,
+   "prs_integrados": []
+  },
+  "leonardonadson": {
+   "commits_main": 0,
+   "prs_integrados": []
+  },
+  "AndreMattheus": {
+   "commits_main": 0,
+   "prs_integrados": []
+  }
+ }
+}

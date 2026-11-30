@@ -82,6 +82,11 @@ jobs:
         run: python -m unittest discover -s docs/scripts -p 'test_metricas_02.py' -v
       - name: Validar registros e integridade dos cortes preservados
         run: python docs/scripts/validar-medicao-sprint-2.py
+      - name: Reapurar o Fator de Participação a partir do snapshot preservado
+        run: |
+          python -m unittest discover -s docs/scripts -p 'test_participacao.py' -v
+          python docs/scripts/conferir-participacao.py apurar docs/evidencias/sprint-2/participacao/20261130T215504Z
+          git diff --exit-code -- docs/evidencias/sprint-2/participacao
       - name: Reproduzir fluxo publicado e linhas de base sem consultar a API
         run: |
           python docs/scripts/medir-fluxo-de-valor.py itens
