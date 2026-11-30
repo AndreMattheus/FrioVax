@@ -54,7 +54,9 @@ Para executar: Docker Engine com Compose (`docker compose`) ou Docker Desktop em
 8080, 8081 e 5432 livres, internet para o primeiro build e Git para obter o repositório.
 Não é necessário instalar Java, Maven, Go, mise ou OpenSSL no host.
 As imagens usam Java 25, Go 1.27 e PostgreSQL 17; as ferramentas de desenvolvimento
-estão fixadas em [mise.toml](mise.toml). Não foi estabelecida versão mínima de Docker.
+estão fixadas em [mise.toml](mise.toml). Não foi estabelecida versão mínima de Docker;
+o Compose foi validado com Docker Engine 29.6.2 (macOS), Docker Desktop 4.94.0/Engine 29.8.2
+(Windows) e Docker 29.10.1 (Fedora, [validação externa](docs/evidencias/sprint-2/validacao/validacao-externa-94.md)).
 
 ```sh
 git clone https://github.com/AndreMattheus/FrioVax.git
